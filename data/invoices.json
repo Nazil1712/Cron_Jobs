@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "status": "paid",
+    "description": "Payment for July electricity bill",
+    "date": "2025-07-05"
+  },
+  {
+    "id": 2,
+    "status": "pending",
+    "description": "Subscription renewal for cloud storage",
+    "date": "2025-07-15"
+  },
+  {
+    "id": 3,
+    "status": "paid",
+    "description": "Grocery purchase",
+    "date": "2025-07-20"
+  },
+  {
+    "id": 4,
+    "status": "pending",
+    "description": "Mobile recharge",
+    "date": "2025-07-25"
+  }
+]
