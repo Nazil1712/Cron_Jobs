@@ -19,17 +19,16 @@ const archiveInvoicesTask = () =>{
             })
         }
 
-        fs
+        fs.writeFileSync(path.join(__dirname,"data","archive.json"),
+        JSON.stringify(paidInvoices),{encoding:'utf-8'})
         
     }catch(err) {
         console.log(`Error : ${err}`)
     }
 
-
-    // console.log("====>>",path.join(__dirname,"data","invoices.json"))
+    console.log(`Schedular2 running at time : ${new Date().toTimeString()}`)
     // console.log("Paid Invoices ==> ",paidInvoices)
     // console.log("Invoices ==> ",invoices)
 }
 
-archiveInvoicesTask(``)
-// cron.schedule("* * * * * *",archiveInvoicesTask)
+cron.schedule("*/30 * * * * *",archiveInvoicesTask)
